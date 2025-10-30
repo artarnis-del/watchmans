@@ -1,0 +1,52 @@
+[
+  {
+    "file": "C:\\Users\\LG\\Desktop\\조사팀\\107\\BSC\\JXB_BSC_Thermo_20250702_2.csv",
+    "time": "2025-07-02T20:18:40",
+    "value": "24.72",
+    "offset": [
+      0,
+      0
+    ],
+    "text": "X=2025-07-02 20:18:40, Y=24.72\nddddd"
+  },
+  {
+    "file": "C:\\Users\\LG\\Desktop\\조사팀\\107\\BSC\\JXB_BSC_Thermo_20250702_2.csv",
+    "time": "2025-07-02T21:00:28",
+    "value": "23.68",
+    "offset": [
+      0,
+      0
+    ],
+    "text": "X=2025-07-02 21:00:28, Y=23.68"
+  },
+  {
+    "file": "C:\\Users\\LG\\Desktop\\조사팀\\107\\BSC\\JXB_BSC_Thermo_20250702_2.csv",
+    "time": "2025-07-02T20:27:04",
+    "value": "24.57",
+    "offset": [
+      18.0,
+      21.6
+    ],
+    "text": "X=2025-07-02 20:27:04, Y=24.57\nffff"
+  },
+  {
+    "file": "C:\\Users\\LG\\Desktop\\조사팀\\107\\BSC\\JXB_BSC_Thermo_20250702_2.csv",
+    "time": "2025-07-02T21:22:01",
+    "value": "65.48",
+    "offset": [
+      -195.1,
+      -36.0
+    ],
+    "text": "X=2025-07-02 21:22:01, Y=65.48\nPeak"
+  },
+  {
+    "file": "C:\\Users\\LG\\Desktop\\조사팀\\107\\BSC\\JXB_BSC_Thermo_20250702_2.csv",
+    "time": "2025-07-02T17:00:19",
+    "value": "38.47",
+    "offset": [
+      24.5,
+      -21.6
+    ],
+    "text": "X=2025-07-02 17:00:19, Y=38.47\nMIn"
+  }
+]

@@ -1,0 +1,4 @@
+pandas
+matplotlib
+# Optional: seaborn if you want seaborn palettes
+# seaborn
